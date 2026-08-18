@@ -1,0 +1,201 @@
+        Research Question: What is the distribution of the homicides in regards to the sex of victims by state?
+                      Rationale: It would help in better gender profiling of the homicide victims.
+
+                                                   The FREQ Procedure
+
+Table of Victim_Sex by State
+
+Frequency
+Percent
+
+Victim_Sex |     Alabama |     Arizona |  California |    Colorado |     Florida |     Georgia |    Illinois |     Indiana |        Iowa |    Maryland |    Michigan | Mississippi |    New York |        Ohio |Pennsylvania |   Tennessee |       Texas |        Total
+-----------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Female     |           0 |           0 |           1 |           0 |           4 |           1 |           1 |           0 |           1 |           0 |           0 |           0 |           1 |           0 |           1 |           0 |           0 |           10
+           |        0.00 |        0.00 |        3.33 |        0.00 |       13.33 |        3.33 |        3.33 |        0.00 |        3.33 |        0.00 |        0.00 |        0.00 |        3.33 |        0.00 |        3.33 |        0.00 |        0.00 |        33.33
+-----------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Male       |           1 |           2 |           1 |           1 |           2 |           2 |           0 |           1 |           1 |           1 |           1 |           1 |           2 |           1 |           0 |           1 |           1 |           19
+           |        3.33 |        6.67 |        3.33 |        3.33 |        6.67 |        6.67 |        0.00 |        3.33 |        3.33 |        3.33 |        3.33 |        3.33 |        6.67 |        3.33 |        0.00 |        3.33 |        3.33 |        63.33
+-----------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Unknown    |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           1 |           0 |           0 |           0 |            1
+           |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        3.33 |        0.00 |        0.00 |        0.00 |         3.33
+-----------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Total      |           1 |           2 |           2 |           1 |           6 |           3 |           1 |           1 |           2 |           1 |           1 |           1 |           3 |           2 |           1 |           1 |           1 |           30
+
+
+Based on the above output, combining all states, males are more likely to be homicide victims(almost 77%)
+Based on the above output, there are no states where female homicide victims outnumber male homicide victims.
+Based on gender profiling of homicide victims, states should take effective measures to curtail male homicides.
+Based on the above output, California ranks highest with the most number of male as well as female homicide victims.
+Further analysis is required to understand why in certain states the gender of homicide victims is unknown.
+        Research Question: What is the distribution of the homicides in regards to the sex of victims by state?
+                      Rationale: It would help in better gender profiling of the homicide victims.
+
+
+  Obs  Victim_Sex     State  COUNT   PERCENT
+-----  ----------  --------  -----  --------
+    1  Male        Arizona       2    6.6667
+    2  Male        Florida       2    6.6667
+    3  Male        Georgia       2    6.6667
+    4  Male        New York      2    6.6667
+    5  Male        Alabama       1    3.3333
+
+... 10 more observations (showing 5 of 15)
+
+
+Based on the above output, combining all states, males are more likely to be homicide victims(almost 77%)
+Based on the above output, there are no states where female homicide victims outnumber male homicide victims.
+Based on gender profiling of homicide victims, states should take effective measures to curtail male homicides.
+Based on the above output, California ranks highest with the most number of male as well as female homicide victims.
+Further analysis is required to understand why in certain states the gender of homicide victims is unknown.
+        Research Question: What is the distribution of the homicides in regards to the sex of victims by state?
+                      Rationale: It would help in better gender profiling of the homicide victims.
+
+
+  Obs  Victim_Sex       State  COUNT   PERCENT
+-----  ----------  ----------  -----  --------
+    1  Female      Florida         4   13.3333
+    2  Female      California      1    3.3333
+    3  Female      Georgia         1    3.3333
+    4  Female      Illinois        1    3.3333
+    5  Female      Iowa            1    3.3333
+
+... 2 more observations (showing 5 of 7)
+
+
+Based on the above output, combining all states, males are more likely to be homicide victims(almost 77%)
+Based on the above output, there are no states where female homicide victims outnumber male homicide victims.
+Based on gender profiling of homicide victims, states should take effective measures to curtail male homicides.
+Based on the above output, California ranks highest with the most number of male as well as female homicide victims.
+Further analysis is required to understand why in certain states the gender of homicide victims is unknown.
+  Research Question: What is the distribution of the homicides in regards to the minimum age of the victim per state?
+           Rationale: This would help identify the states having maximum homicide victims as new born/infants
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : Victim_Age
+
+                                                            N
+                                          State           Obs         Minimum
+                                          -----------------------------------
+                                          Alabama           1      27.0000000
+                                          Arizona           2      24.0000000
+                                          California        2      37.0000000
+                                          Colorado          1      36.0000000
+                                          Florida           6      22.0000000
+                                          Georgia           3      19.0000000
+                                          Illinois          1      22.0000000
+                                          Indiana           1      77.0000000
+                                          Iowa              2      12.0000000
+                                          Maryland          1      32.0000000
+                                          Michigan          1      26.0000000
+                                          Mississippi       1      35.0000000
+                                          New York          3      28.0000000
+                                          Ohio              2      34.0000000
+                                          Pennsylvania      1      64.0000000
+                                          Tennessee         1      61.0000000
+                                          Texas             1      99.0000000
+                                          -----------------------------------
+
+
+Based on the above output, California has the highest number(18,115) of homicide victims as new born/infants(age 0).
+Based on the above output, New York(11,484) and Texas(11,103) rank second and third with the highest number of homicides victims as new born/infants(age 0).
+Except, West Virginia which has the minimum homicide victim age as 1, minimum victim age is 0 for all other states.
+   Research Question: What is the distribution of the homicides in regards to the race/ethnicity of victims by state?
+                Rationale: It would help in better profiling of the homicide victims in various states.
+
+                                                   The FREQ Procedure
+
+Table of Victim_Race by State
+
+Frequency
+Percent
+
+Victim_Race                   |     Alabama |     Arizona |  California |    Colorado |     Florida |     Georgia |    Illinois |     Indiana |        Iowa |    Maryland |    Michigan | Mississippi |    New York |        Ohio |Pennsylvania |   Tennessee |       Texas |        Total
+------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Black                         |           1 |           0 |           1 |           0 |           2 |           3 |           1 |           0 |           1 |           1 |           1 |           1 |           0 |           0 |           0 |           1 |           0 |           13
+                              |        3.33 |        0.00 |        3.33 |        0.00 |        6.67 |       10.00 |        3.33 |        0.00 |        3.33 |        3.33 |        3.33 |        3.33 |        0.00 |        0.00 |        0.00 |        3.33 |        0.00 |        43.33
+------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Native American/Alaska Native |           0 |           0 |           0 |           0 |           1 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |            1
+                              |        0.00 |        0.00 |        0.00 |        0.00 |        3.33 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |         3.33
+------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Unknown                       |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           1 |           0 |           0 |           0 |            1
+                              |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        3.33 |        0.00 |        0.00 |        0.00 |         3.33
+------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+White                         |           0 |           2 |           1 |           1 |           3 |           0 |           0 |           1 |           1 |           0 |           0 |           0 |           3 |           1 |           1 |           0 |           1 |           15
+                              |        0.00 |        6.67 |        3.33 |        3.33 |       10.00 |        0.00 |        0.00 |        3.33 |        3.33 |        0.00 |        0.00 |        0.00 |       10.00 |        3.33 |        3.33 |        0.00 |        3.33 |        50.00
+------------------------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Total                         |           1 |           2 |           2 |           1 |           6 |           3 |           1 |           1 |           2 |           1 |           1 |           1 |           3 |           2 |           1 |           1 |           1 |           30
+
+
+Table of Victim_Ethnicity by State
+
+Frequency
+Percent
+
+Victim_Ethnicity |     Alabama |     Arizona |  California |    Colorado |     Florida |     Georgia |    Illinois |     Indiana |        Iowa |    Maryland |    Michigan | Mississippi |    New York |        Ohio |Pennsylvania |   Tennessee |       Texas |        Total
+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Hispanic         |           0 |           1 |           0 |           0 |           1 |           0 |           0 |           0 |           0 |           0 |           0 |           0 |           1 |           0 |           0 |           0 |           0 |            3
+                 |        0.00 |        3.33 |        0.00 |        0.00 |        3.33 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        0.00 |        3.33 |        0.00 |        0.00 |        0.00 |        0.00 |        10.00
+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Not Hispanic     |           1 |           1 |           2 |           1 |           4 |           1 |           0 |           0 |           2 |           1 |           0 |           1 |           1 |           1 |           1 |           1 |           1 |           19
+                 |        3.33 |        3.33 |        6.67 |        3.33 |       13.33 |        3.33 |        0.00 |        0.00 |        6.67 |        3.33 |        0.00 |        3.33 |        3.33 |        3.33 |        3.33 |        3.33 |        3.33 |        63.33
+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Unknown          |           0 |           0 |           0 |           0 |           1 |           2 |           1 |           1 |           0 |           0 |           1 |           0 |           1 |           1 |           0 |           0 |           0 |            8
+                 |        0.00 |        0.00 |        0.00 |        0.00 |        3.33 |        6.67 |        3.33 |        3.33 |        0.00 |        0.00 |        3.33 |        0.00 |        3.33 |        3.33 |        0.00 |        0.00 |        0.00 |        26.67
+-----------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------+-------------
+Total            |           1 |           2 |           2 |           1 |           6 |           3 |           1 |           1 |           2 |           1 |           1 |           1 |           3 |           2 |           1 |           1 |           1 |           30
+
+
+Based on the output, the most number of homicide victims are likely to be white(54.49%), followed by black(42.65%).
+About 60% of the total homicide victims combining all states are of Non-Hispanic ethnicity.
+   Research Question: What is the distribution of the homicides in regards to the race/ethnicity of victims by state?
+                Rationale: It would help in better profiling of the homicide victims in various states.
+
+
+  Obs  Victim_Race       State  COUNT   PERCENT
+-----  -----------  ----------  -----  --------
+    1  White        Florida         3   10.0000
+    2  White        New York        3   10.0000
+    3  White        Arizona         2    6.6667
+    4  White        California      1    3.3333
+    5  White        Colorado        1    3.3333
+
+... 5 more observations (showing 5 of 10)
+
+
+Based on the output, the most number of homicide victims are likely to be white(54.49%), followed by black(42.65%).
+About 60% of the total homicide victims combining all states are of Non-Hispanic ethnicity.
+   Research Question: What is the distribution of the homicides in regards to the race/ethnicity of victims by state?
+                Rationale: It would help in better profiling of the homicide victims in various states.
+
+
+  Obs  Victim_Race       State  COUNT   PERCENT
+-----  -----------  ----------  -----  --------
+    1  Black        Georgia         3   10.0000
+    2  Black        Florida         2    6.6667
+    3  Black        Alabama         1    3.3333
+    4  Black        California      1    3.3333
+    5  Black        Illinois        1    3.3333
+
+... 5 more observations (showing 5 of 10)
+
+
+Based on the output, the most number of homicide victims are likely to be white(54.49%), followed by black(42.65%).
+About 60% of the total homicide victims combining all states are of Non-Hispanic ethnicity.
+   Research Question: What is the distribution of the homicides in regards to the race/ethnicity of victims by state?
+                Rationale: It would help in better profiling of the homicide victims in various states.
+
+
+  Obs  Victim_Ethnicity       State  COUNT   PERCENT
+-----  ----------------  ----------  -----  --------
+    1  Not Hispanic      Florida         4   13.3333
+    2  Not Hispanic      California      2    6.6667
+    3  Not Hispanic      Iowa            2    6.6667
+    4  Not Hispanic      Alabama         1    3.3333
+    5  Not Hispanic      Arizona         1    3.3333
+
+... 9 more observations (showing 5 of 14)
+
+
+Based on the output, the most number of homicide victims are likely to be white(54.49%), followed by black(42.65%).
+About 60% of the total homicide victims combining all states are of Non-Hispanic ethnicity.

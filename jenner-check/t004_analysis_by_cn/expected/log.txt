@@ -1,0 +1,68 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA homicide_raw
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote homicide_raw (30 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=homicide_raw
+
+NOTE: Read 30 rows from homicide_raw.
+NOTE: Wrote _null_ (30 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA homicide_analytic_file
+
+
+NOTE: Read 30 rows from homicide_raw.
+NOTE: Wrote homicide_analytic_file (30 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset FreqCountState has 17 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqCountState
+
+NOTE: Read 17 rows from FreqCountState.
+NOTE: Wrote FreqCountState_Desc (17 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqCountRel has 10 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=FreqCountRel
+
+NOTE: Read 10 rows from FreqCountRel.
+NOTE: Wrote FreqCountRel_Desc (10 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset State_Crime_Solved has 21 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=State_Crime_Solved
+
+NOTE: Read 21 rows from State_Crime_Solved.
+NOTE: Wrote State_Crime_Solved_Desc (21 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: What are the top 5 states with highest number of homicides?.
+NOTE: Option TITLE2 changed to Rationale: This would help to understand at which states homicides happen the most, and thus the plan on police allocation could be made properly..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, homicides happen the most at California, New York, Texas, Florida and Michigan..
+NOTE: PROC PRINT data=FreqCountState_Desc
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: What are the top five relationships between the victims and perpetrators that are involved in the incidents?.
+NOTE: Option TITLE2 changed to Rationale: This would help to identify what types of relationships have the highest homicide rates, and could help investigators profile a likely perpetrator..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, the common relationships between victims and perpetrators are unknown..
+NOTE: Option FOOTNOTE2 changed to Based on the above output, the second and third relationships that are most involved in homicides are accquaintance and strangers..
+NOTE: Option FOOTNOTE3 changed to Based on the above output, the homicides also often happen between wife-husbands, and friends..
+NOTE: PROC PRINT data=FreqCountRel_Desc
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: How is the number of crimes that was solved successfully by state?.
+NOTE: Option TITLE2 changed to Rationale: This would help to identify the performance of solving homicides at each state of all time..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, California and Texas are the top two states that successfully solved homicide cases, nearly 11 percent and 7 percent respectivey..
+NOTE: Option FOOTNOTE2 changed to Based on the above output, Vermont is the state that has lowest rate of solving homicide cases with 0.03 percent..
+NOTE: PROC PRINT data=State_Crime_Solved_Desc
+
+NOTE: PROC PRINT completed: 14 observations printed, 4 variables

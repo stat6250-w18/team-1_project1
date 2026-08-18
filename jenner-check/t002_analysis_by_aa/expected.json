@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T22:29:36Z",
+  "_captured_run_id": "r_888e9fec56824ed7a8feae8f0a8c579c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

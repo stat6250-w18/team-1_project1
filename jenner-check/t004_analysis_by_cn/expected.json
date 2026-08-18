@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T22:31:10Z",
+  "_captured_run_id": "r_f0687c9fe9d24037b2900e9b33867c42",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINT data=FreqCountState_Desc",
+    "NOTE: PROC PRINT data=FreqCountRel_Desc",
+    "NOTE: PROC PRINT data=State_Crime_Solved_Desc"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
