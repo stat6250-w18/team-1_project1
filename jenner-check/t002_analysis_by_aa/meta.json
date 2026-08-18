@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_by_aa",
+  "source_file": "STAT6250-01_w18-team-1_project1_data_analysis_by_AA.sas",
+  "source_blob_sha": "479bbcf289a600fbad88e4ae121bd0aa94d0195c",
+  "source_commit": "8dbaed271c50acd21a6b22cdd66a3d0d7772c0bb",
+  "notes": "Team member AA's analysis: PROC FREQ Victim_Sex*State, PROC MEANS(MIN) Victim_Age by State, PROC FREQ Victim_Race/Ethnicity*State, plus PROC PRINT of the top-5 sorted subsets. Original %includes the shared data-prep file and uses an OS shell 'cd' trick to resolve its relative path; both are replaced here by inlining the prep logic directly against the mock homicide_raw loaded in autoexec.sas. All titles, footnotes, and PROC steps are unchanged from the source."
+}

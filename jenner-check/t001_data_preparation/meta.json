@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-01_w18-team-1_project1_data_preparation.sas",
+  "source_blob_sha": "2ef406218653c1cf11ed51b7a0d28fa0227b7b85",
+  "source_commit": "8dbaed271c50acd21a6b22cdd66a3d0d7772c0bb",
+  "notes": "The shared data-prep pipeline all three analysis files %include. Original fetches Homicide_Dataset.xlsx over PROC HTTP from a github raw URL and PROC IMPORTs it; that network fetch is replaced in autoexec.sas with 30 inline rows sampled from the same public Kaggle homicide-reports dataset (identical column layout), so the PROC SORT dedup check, the keep/retain DATA step, and every downstream PROC FREQ/PROC SORT run exactly as the authors wrote them, producing 21 derived datasets."
+}

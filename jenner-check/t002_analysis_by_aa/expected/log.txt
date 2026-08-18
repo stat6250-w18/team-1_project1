@@ -1,0 +1,94 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA homicide_raw
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote homicide_raw (30 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=homicide_raw
+
+NOTE: Read 30 rows from homicide_raw.
+NOTE: Wrote _null_ (30 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA homicide_analytic_file
+
+
+NOTE: Read 30 rows from homicide_raw.
+NOTE: Wrote homicide_analytic_file (30 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset homicide_analytic_file_freq_sex has 23 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=homicide_analytic_file_freq_sex
+
+NOTE: Read 23 rows from homicide_analytic_file_freq_sex.
+NOTE: Wrote homicide_freq_sex_M (15 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=homicide_analytic_file_freq_sex
+
+NOTE: Read 23 rows from homicide_analytic_file_freq_sex.
+NOTE: Wrote homicide_freq_sex_F (7 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset homicide_freq_victim_race has 22 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset homicide_freq_victim_ethnicity has 24 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=homicide_freq_victim_race
+
+NOTE: Read 22 rows from homicide_freq_victim_race.
+NOTE: Wrote homicide_freq_victim_white (10 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=homicide_freq_victim_race
+
+NOTE: Read 22 rows from homicide_freq_victim_race.
+NOTE: Wrote homicide_freq_victim_black (10 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=homicide_freq_victim_ethnicity
+
+NOTE: Read 24 rows from homicide_freq_victim_ethnicity.
+NOTE: Wrote homicide_freq_victim_nonhispanic (14 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: What is the distribution of the homicides in regards to the sex of victims by state?.
+NOTE: Option TITLE2 changed to Rationale: It would help in better gender profiling of the homicide victims..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, combining all states, males are more likely to be homicide victims(almost 77%).
+NOTE: Option FOOTNOTE2 changed to Based on the above output, there are no states where female homicide victims outnumber male homicide victims..
+NOTE: Option FOOTNOTE3 changed to Based on gender profiling of homicide victims, states should take effective measures to curtail male homicides..
+NOTE: Option FOOTNOTE4 changed to Based on the above output, California ranks highest with the most number of male as well as female homicide victims..
+NOTE: Option FOOTNOTE5 changed to Further analysis is required to understand why in certain states the gender of homicide victims is unknown..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=homicide_freq_sex_M
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+NOTE: PROC PRINT data=homicide_freq_sex_F
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+NOTE: Option TITLE changed to Research Question: What is the distribution of the homicides in regards to the minimum age of the victim per state?.
+NOTE: Option TITLE2 changed to Rationale: This would help identify the states having maximum homicide victims as new born/infants.
+NOTE: Option FOOTNOTE1 changed to Based on the above output, California has the highest number(18,115) of homicide victims as new born/infants(age 0)..
+NOTE: Option FOOTNOTE2 changed to Based on the above output, New York(11,484) and Texas(11,103) rank second and third with the highest number of homicides victims as new born/infants(age 0)..
+NOTE: Option FOOTNOTE3 changed to Except, West Virginia which has the minimum homicide victim age as 1, minimum victim age is 0 for all other states..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: What is the distribution of the homicides in regards to the race/ethnicity of victims by state?.
+NOTE: Option TITLE2 changed to Rationale: It would help in better profiling of the homicide victims in various states..
+NOTE: Option FOOTNOTE1 changed to Based on the output, the most number of homicide victims are likely to be white(54.49%), followed by black(42.65%)..
+NOTE: Option FOOTNOTE2 changed to About 60% of the total homicide victims combining all states are of Non-Hispanic ethnicity..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=homicide_freq_victim_white
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+NOTE: PROC PRINT data=homicide_freq_victim_black
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+NOTE: PROC PRINT data=homicide_freq_victim_nonhispanic
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

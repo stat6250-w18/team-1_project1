@@ -1,0 +1,65 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA homicide_raw
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote homicide_raw (30 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=homicide_raw
+
+NOTE: Read 30 rows from homicide_raw.
+NOTE: Wrote _null_ (30 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA homicide_analytic_file
+
+
+NOTE: Read 30 rows from homicide_raw.
+NOTE: Wrote homicide_analytic_file (30 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset homicide_analytic_file_freq has 28 observations and 6 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=homicide_analytic_file_freq
+
+NOTE: Read 28 rows from homicide_analytic_file_freq.
+NOTE: Wrote homicide_freq_asc (28 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=homicide_analytic_file_freq
+
+NOTE: Read 28 rows from homicide_analytic_file_freq.
+NOTE: Wrote homicide_freq_desc (28 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: What is the distribution of the homicides in regards to the age of perpetrators?.
+NOTE: Option TITLE2 changed to Rationale: It would help in understanding if juveniles or adults are more likely to be homicide perpetrators..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, 50% of US homicide perpetrators from 1980 to 2014 are aged 23 or younger..
+NOTE: Option FOOTNOTE2 changed to Further analysis to look for shifts in typical perpetrator age over time bins may be necessary, since ideologies can change drastically over a 34 year period..
+NOTE: PROC UNIVARIATE
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: Which agency has the highest rate for solving homicide cases? Which has the lowest?.
+NOTE: Option TITLE2 changed to Rationale: This would help determine whether certain agencies have particularly high number of unsolved cases and could benefit from additional training..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, Abbeville and many other agencies have a 100% success rate in solving homicide cases. Harrison Town seems to have the lowest at 3.7%..
+NOTE: Option FOOTNOTE2 changed to However, the denominator varies wildly by agency, so some with only a few homicides may appear to have higher success rates (i.e. Abernathy only has 1 homicide which was solved, resulting in 100% success rate)..
+NOTE: Option FOOTNOTE3 changed to In addition, more analysis is needed at a higher level of granularity..
+NOTE: PROC PRINT data=homicide_freq_asc
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+NOTE: PROC PRINT data=homicide_freq_desc
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+NOTE: Option TITLE changed to Research Question: Which weapons used and types of homicide are most prevalent in each state?.
+NOTE: Option TITLE2 changed to Rationale: For different motives, this should identify weapons that are most easily accessible and might benefit the public by implementing heavier regulations on weapon control..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, handguns have the highest prevalence in homicides in the US. Handguns were the weapon of choice for nearly half (45%) of the homicides committed across all States. Murder or manslaughter appears to be the most common type of homicide (about 99% of all homicides)..
+NOTE: Option FOOTNOTE2 changed to The majority of both types of homicide (manslaughter by negligence and murder or manslaughter) involve guns (guns, firearms, handguns, rifles, and shotguns)..
+NOTE: Option FOOTNOTE3 changed to Broken out by State, the majority of homicides per State involve guns (gun, firearm, handgun, rifle, or shotgun) or knives..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

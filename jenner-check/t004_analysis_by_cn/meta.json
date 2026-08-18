@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_by_cn",
+  "source_file": "STAT6250-01_w18-team-1_project1_data_analysis_by_CN.sas",
+  "source_blob_sha": "71fc06cafcf9c9cc74e307cc039d0251bbb6471f",
+  "source_commit": "8dbaed271c50acd21a6b22cdd66a3d0d7772c0bb",
+  "notes": "Team member CN's analysis: PROC PRINT of the top-5 states by homicide count, top-5 victim-perpetrator relationships, and solve rates by state, all sourced from PROC FREQ/PROC SORT summary datasets. Original %includes the shared data-prep file and uses an OS shell 'cd' trick; both are replaced here by inlining the prep logic directly against the mock homicide_raw loaded in autoexec.sas. All titles, footnotes, and PROC steps are unchanged from the source."
+}

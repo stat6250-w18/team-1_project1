@@ -1,0 +1,58 @@
+                     Research Question: What are the top 5 states with highest number of homicides?
+Rationale: This would help to understand at which states homicides happen the most, and thus the plan on police allocation could be made properly.
+
+
+  Obs       State  COUNT   PERCENT
+-----  ----------  -----  --------
+    1  Florida         6   20.0000
+    2  Georgia         3   10.0000
+    3  New York        3   10.0000
+    4  Arizona         2    6.6667
+    5  California      2    6.6667
+
+... 12 more observations (showing 5 of 17)
+
+
+Based on the above output, homicides happen the most at California, New York, Texas, Florida and Michigan.
+Research Question: What are the top five relationships between the victims and perpetrators that are involved in the incidents?
+Rationale: This would help to identify what types of relationships have the highest homicide rates, and could help investigators profile a likely perpetrator.
+
+
+  Obs  Relationship  COUNT   PERCENT
+-----  ------------  -----  --------
+    1  Acquaintance      8   26.6667
+    2  Unknown           7   23.3333
+    3  Girlfriend        4   13.3333
+    4  Stranger          4   13.3333
+    5  Mother            2    6.6667
+
+... 5 more observations (showing 5 of 10)
+
+
+Based on the above output, the common relationships between victims and perpetrators are unknown.
+Based on the above output, the second and third relationships that are most involved in homicides are accquaintance and strangers.
+Based on the above output, the homicides also often happen between wife-husbands, and friends.
+                 Research Question: How is the number of crimes that was solved successfully by state?
+         Rationale: This would help to identify the performance of solving homicides at each state of all time.
+
+
+  Obs         State  Crime_Solved  COUNT   PERCENT
+-----  ------------  ------------  -----  --------
+    1  Florida       Yes               5   16.6667
+    2  Arizona       Yes               2    6.6667
+    3  California    Yes               2    6.6667
+    4  Georgia       Yes               2    6.6667
+    5  Iowa          Yes               2    6.6667
+    6  New York      Yes               2    6.6667
+    7  Alabama       Yes               1    3.3333
+   13  Maryland      Yes               1    3.3333
+   14  Michigan      Yes               1    3.3333
+   15  Mississippi   Yes               1    3.3333
+   18  Ohio          Yes               1    3.3333
+   19  Pennsylvania  Yes               1    3.3333
+   20  Tennessee     Yes               1    3.3333
+   21  Texas         Yes               1    3.3333
+
+
+Based on the above output, California and Texas are the top two states that successfully solved homicide cases, nearly 11 percent and 7 percent respectivey.
+Based on the above output, Vermont is the state that has lowest rate of solving homicide cases with 0.03 percent.

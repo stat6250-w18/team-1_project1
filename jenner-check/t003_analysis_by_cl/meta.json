@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_by_cl",
+  "source_file": "STAT6250-01_w18-team-1_project1_data_analysis_by_CL.sas",
+  "source_blob_sha": "ab2ef2e91be7598b40a375be7b24b444ce56c15b",
+  "source_commit": "8dbaed271c50acd21a6b22cdd66a3d0d7772c0bb",
+  "notes": "Team member CL's analysis: PROC UNIVARIATE with HISTOGRAM on Perpetrator_Age (produces full moments/quantiles/tests output plus an SVG histogram), PROC MEANS mean/median/min/q1/q3/max, agency solve-rate PROC PRINT of sorted subsets, and PROC FREQ on weapon/crime_type crosstabs. Original %includes the shared data-prep file and uses an OS shell 'cd' trick; both are replaced here by inlining the prep logic directly against the mock homicide_raw loaded in autoexec.sas. All titles, footnotes, and PROC steps are unchanged from the source."
+}

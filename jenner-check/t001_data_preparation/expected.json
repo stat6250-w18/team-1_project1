@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T22:28:23Z",
+  "_captured_run_id": "r_9ea0610d4ee44adab17675a7ab7fc7f9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote homicide_analytic_file (30 rows, 21 columns).",
+    "NOTE: Wrote FreqCountState_Desc (17 rows, 3 columns).",
+    "NOTE: Wrote State_Crime_Solved_Desc (21 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
